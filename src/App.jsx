@@ -53,7 +53,7 @@ function App() {
       {!isOpen && (
         <div className="open-btn-container">
           <button onClick={() => setIsOpen(true)}>
-            💌 Click to Open Invitation
+            💌 Click Here to Open Your Invitation
           </button>
         </div>
       )}
