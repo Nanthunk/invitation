@@ -203,7 +203,8 @@ function App() {
       {/* FOOTER */}
       <center>
       <footer>
-        <p>🙏 We look forward to your presence 🙏</p>
+        <p>  We look forward to your presence  </p>
+        <br />
         <p> Join with Us, And Bless Our Babies</p>
       </footer>
       </center>
