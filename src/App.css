@@ -35,14 +35,15 @@ body {
   transition: transform 1s ease-in-out;
 }
 
-.cover.top { top: 0; }
+.cover.top { top: -2%; }
 .cover.bottom { bottom: 0; }
 
 /* BUTTON */
 .open-btn-container {
   position: fixed;
-  top: 42%;
-  left: 50%;
+  top: 48%;
+   left: 50%; 
+  min-width: 300px;
   transform: translate(-50%, -50%);
   z-index: 1000;
 }
@@ -268,10 +269,12 @@ footer {
 
   .cover.top {
     background-image: url('./assets/mbl-card-1.png') !important;
+    height: 50%;
   }
 
   .cover.bottom {
     background-image: url('./assets/mbl-card-2.png') !important;
+    height: 50%;
   }
 
   .hero {
