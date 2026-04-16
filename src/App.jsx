@@ -53,7 +53,7 @@ function App() {
       {!isOpen && (
         <div className="open-btn-container">
           <button onClick={() => setIsOpen(true)}>
-            💌 Click Here to Open Your Invitation
+            Click Here to Open Your Invitation
           </button>
         </div>
       )}
@@ -96,7 +96,7 @@ function App() {
 
       {/* KIDS */}
       <section className="section glass" data-aos="zoom-in">
-        <h2>Our Little Stars ⭐</h2>
+        <h2>Our Little Stars⭐</h2>
 
         <div className="kids-container">
           <div className="kid-card">
@@ -117,7 +117,7 @@ function App() {
 
       {/* HIGHLIGHTS */}
       <section className="section alt" data-aos="fade-up">
-        <h2>✨ Event Highlights</h2>
+        <h2>✨Event Highlights</h2>
         <br />
         <div className="highlight-grid">
           <div>🎉 Traditional Rituals</div>
@@ -137,7 +137,7 @@ function App() {
 
       {/* VENUE */}
       <section className="section alt" data-aos="zoom-in">
-        <h2>📍 Venue</h2>
+        <h2>📍Venue</h2>
         <br />
         <p>At our Home</p>
         <p>- Chengam</p>
@@ -155,14 +155,14 @@ function App() {
 
       {/* DRESS CODE */}
       <section className="section glass" data-aos="fade-up">
-        <h2>👗 Dress Code</h2>
+        <h2>Dress Code</h2>
         <br />
         <p>Traditional Attire Preferred</p>
       </section>
 
       {/* COUNTDOWN */}
       <section className="section alt" data-aos="flip-left">
-        <h2>⏳ Countdown</h2>
+        <h2>⏳Countdown for Function</h2>
         <br />
         <div className="countdown">
           {Object.entries(timeLeft).map(([key, value]) => (
@@ -176,7 +176,7 @@ function App() {
 
       {/* RSVP */}
       <section className="section glass" data-aos="zoom-in">
-        <h2>📩 Make a Message</h2>
+        <h2>📩Make a Message</h2>
         <br />
 
         <p>Kindly confirm your presence</p>
@@ -194,7 +194,7 @@ function App() {
 
       {/* CONTACT */}
       <section className="section alt">
-        <h2>📞 Contact</h2>
+        <h2>📞Contact</h2>
         <br />
         <p>Senthil Kumar , Govindhan</p>
         <p>+91 88386 00973 , +91 94980 80502</p>

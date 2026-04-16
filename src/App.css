@@ -41,17 +41,18 @@ body {
 /* BUTTON */
 .open-btn-container {
   position: fixed;
-  top: 50%;
+  top: 42%;
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 1000;
 }
 
 .open-btn-container button {
-  padding: 30px 40px;
-  font-size: 16px;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-family: cursive;
   border: none;
-  border-radius:10px 80px 10px 80px;
+  border-radius:0px 80px 0px 80px;
   background: linear-gradient(135deg, #FFD700, #FF8C00);
   color: #000;
   font-weight: bold;
@@ -130,6 +131,7 @@ body {
 
 .section h2 {
   color: #ff6f00;
+  font-family: cursive;
 }
 
 .section p {
@@ -277,9 +279,9 @@ footer {
     background: url('./assets/mbl-bg.png') center/cover no-repeat;
   }
 
-  .glow { font-size: 28px; }
-  .main-title { font-size: 26px; }
-  .tagline { font-size: 14px; }
+  .glow { font-size: 48px; font-weight: 900; font-family: Arial, Helvetica, sans-serif; }
+  .main-title { font-size: 50px; font-family: cursive; }
+  .tagline { font-size: 20px; }
 
   .section {
     padding: 40px 15px;
