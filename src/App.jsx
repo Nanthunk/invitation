@@ -78,10 +78,10 @@ function App() {
         <h2>Invitation Message</h2>
         <br />
         <p>
-          With great joy and happiness in our family, we are delighted to invite you to the ear piercing ceremony of our beloved children.</p>
-         <p>On this special occasion, we warmly welcome you to join us and celebrate together.</p>
-<p>Your gracious presence and blessings will make this moment even more meaningful and memorable for us.</p>
-<p>Kindly grace the event, share your love, and bless our little ones with your good wishes.</p>
+          • With great joy and happiness in our family, we are delighted to invite you to the ear piercing ceremony of our beloved children.</p>
+         <p>• On this special occasion, we warmly welcome you to join us and celebrate together.</p>
+<p>• Your gracious presence and blessings will make this moment even more meaningful and memorable for us.</p>
+<p>• Kindly grace the event, share your love, and bless our little ones with your good wishes.</p>
 
       </section>
 
@@ -140,7 +140,7 @@ function App() {
         <h2>📍 Venue</h2>
         <br />
         <p>At our Home</p>
-        <p>Chengam</p>
+        <p>- Chengam</p>
         <br />
 
         <iframe
